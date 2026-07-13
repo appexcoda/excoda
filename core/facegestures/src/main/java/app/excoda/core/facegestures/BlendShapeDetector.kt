@@ -127,6 +127,8 @@ class BlendShapeDetector(
         val faceWidth = abs(faceRight.x() - faceLeft.x()).coerceAtLeast(0f)
         if (faceHeight < MIN_FACE_HEIGHT || faceWidth < MIN_FACE_WIDTH) {
             resetNodTracking()
+            baselineNoseY = Float.NaN
+            baselineNoseX = Float.NaN
             return 0f
         }
 
