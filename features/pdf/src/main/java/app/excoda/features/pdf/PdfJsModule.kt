@@ -135,6 +135,10 @@ object PdfJsModule : FileModule {
                         LxLog.i("PageTurn", "Smile → Previous page (PDF)")
                         holder.previousPage()
                     }
+                    app.excoda.core.facegestures.FaceGestureType.HeadNod -> {
+                        LxLog.i("PageTurn", "Head nod → Next page (PDF)")
+                        holder.nextPage()
+                    }
                 }
             }
         ) {

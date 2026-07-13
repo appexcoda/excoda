@@ -278,6 +278,10 @@ object AlphaTabModule : FileModule {
                         LxLog.i("PageTurn", "Smile → Previous page")
                         holder.previousPage()
                     }
+                    FaceGestureType.HeadNod -> {
+                        LxLog.i("PageTurn", "Head nod → Next page")
+                        holder.nextPage()
+                    }
                 }
             },
             isCenterZoneHidden = isCenterZoneHidden

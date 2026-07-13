@@ -7,6 +7,7 @@ enum class FaceGestureType {
     Smile,
     MouthStretchRight,
     MouthStretchLeft,
+    HeadNod,
 }
 
 interface FaceGestureHost {

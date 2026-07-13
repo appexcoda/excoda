@@ -5,8 +5,8 @@ enum class GestureMode(val displayName: String) {
     BROW_SMILE("Brow and smile");
 
     fun getDescription(): String = when (this) {
-        MOUTH_MOVEMENTS -> "😏 Move mouth right/left to turn pages"
-        BROW_SMILE -> "🤨 Right Eyebrow Up → Forward • 😊 Smile → Back"
+        MOUTH_MOVEMENTS -> "😏 Move mouth right/left to turn pages • 🤷 Nod → Forward"
+        BROW_SMILE -> "🤨 Right Eyebrow Up → Forward • 😊 Smile → Back • 🤷 Nod → Forward"
     }
 
     companion object {
