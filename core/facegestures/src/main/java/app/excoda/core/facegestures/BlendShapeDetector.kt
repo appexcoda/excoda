@@ -115,7 +115,7 @@ class BlendShapeDetector(
 
     private fun detectHeadNod(face: FaceResult): Float {
         val landmarks = face.landmarks
-        if (landmarks.size <= CHIN_INDEX) return consumeNodPulseIfAny()
+        if (landmarks.size <= FACE_RIGHT_INDEX) return consumeNodPulseIfAny()
 
         val forehead = landmarks[FOREHEAD_INDEX]
         val nose = landmarks[NOSE_TIP_INDEX]
