@@ -1,0 +1,24 @@
+Excoda
+Copyright 2025 github.com/appexcoda
+
+This application incorporates components from:
+- AlphaTab (MPL-2.0)
+- alphaSkia by CoderLine (BSD 3-Clause)
+- Bravura font by Steinberg Media Technologies (SIL Open Font License 1.1)
+- Sonivox soundfont by Sonic Network Inc. (Apache 2.0)
+- MediaPipe by Google (Apache 2.0)
+- smbj by Hierynomus (Apache 2.0), including asn-one (Apache 2.0)
+- Bouncy Castle Crypto APIs (MIT)
+- Mbassador (MIT)
+- SLF4J (MIT)
+- Checker Framework annotations (MIT)
+- MaterialKolor (MIT), including Colormath (MIT)
+- Multiplatform Markdown Renderer by Mike Penz (Apache 2.0)
+- Poko annotations (Apache 2.0)
+- Reorderable (Apache 2.0)
+- Protocol Buffers by Google (BSD 3-Clause)
+- ZXing ("Zebra Crossing") by ZXing authors (Apache 2.0)
+- Android Open Source Project libraries (Apache 2.0)
+- Square, Inc. libraries (Apache 2.0)
+- Kotlin Standard Library and Kotlinx libraries by JetBrains (Apache 2.0)
+- Google libraries (Apache 2.0)
